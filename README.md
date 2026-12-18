@@ -9,13 +9,24 @@
 </div>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/pandurangmore/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/Pandurang-More"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:morepb.is.25@nitj.ac.in"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/pandurangmore/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Pandurang-More">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="mailto:morepb.is.25@nitj.ac.in">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  &nbsp;
   <img src="https://komarev.com/ghpvc/?username=Pandurang-More&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS" alt="Profile views" />
 </div>
 
 <br/>
+
+---
 
 ## 🧑‍💻 About Me
 
@@ -39,73 +50,63 @@ class Pandurang:
 
 I build software and I study how it breaks. My background is **AI & Data Science**, my master's is in **Information Security**, and most of my time goes into **backend and ML engineering** — with enough security depth to know where the holes are.
 
-- 🧱 **Building** — a Django job-application tracker, now being rebuilt on **React + DRF + PostgreSQL + AWS**
-- 🤖 **AI/ML** — RAG pipelines, LLM benchmarking, PyTorch; currently evaluating how small open LLMs handle **code-mixed Hindi/Marathi–English instructions**
-- 🛡️ **Security** — researching **hybrid Android malware detection**; presented a seminar on **Adversarial Machine Learning**
-- 🎓 **Teaching Assistant** for B.Tech students, and **Placement Coordinator** for M.Tech CSE (IS) at NIT Jalandhar
-- 💬 **Ask me about** Python, Django, C++/DSA, LLM pipelines, or AI model security
+&nbsp;&nbsp;🧱&nbsp; **Building** — a Django job-application tracker, now being rebuilt on **React + DRF + PostgreSQL + AWS**
+
+&nbsp;&nbsp;🤖&nbsp; **AI/ML** — RAG pipelines, LLM benchmarking, PyTorch; evaluating how small open LLMs handle **code-mixed Hindi/Marathi–English instructions**
+
+&nbsp;&nbsp;🛡️&nbsp; **Security** — researching **hybrid Android malware detection**; presented a seminar on **Adversarial Machine Learning**
+
+&nbsp;&nbsp;🎓&nbsp; **At NIT Jalandhar** — Teaching Assistant for B.Tech students, and Placement Coordinator for M.Tech CSE (IS)
+
+&nbsp;&nbsp;💬&nbsp; **Ask me about** — Python, Django, C++/DSA, LLM pipelines, or AI model security
 
 <br/>
+
+---
 
 ## 🛠️ Tech Stack
 
-<table>
-<tr>
-<td valign="top" width="33%">
+<h4 align="center">💻 &nbsp;Languages &amp; Development</h4>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
-### 💻 Development
-<div align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /><br/>
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /><br/>
-<img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-</div>
+<h4 align="center">🤖 &nbsp;AI &amp; Machine Learning</h4>
+<p align="center">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/SLURM%20HPC-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
+</p>
 
-</td>
-<td valign="top" width="33%">
-
-### 🤖 AI / ML
-<div align="center">
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" /><br/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/RAG_Pipelines-5A2D82?style=flat-square&logo=databricks&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/HPC_%2F_SLURM-76B900?style=flat-square&logo=nvidia&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/LLM_Evaluation-412991?style=flat-square&logo=openai&logoColor=white" />
-</div>
-
-</td>
-<td valign="top" width="33%">
-
-### 🛡️ Security & Systems
-<div align="center">
-<img src="https://img.shields.io/badge/Adversarial_ML-8B0000?style=flat-square&logo=pytorch&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/Malware_Analysis-B22222?style=flat-square&logo=virustotal&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" /><br/>
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/Networking-005571?style=flat-square&logo=cisco&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/Cryptography-2F4F4F?style=flat-square&logo=letsencrypt&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" /><br/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
-</div>
-
-</td>
-</tr>
-</table>
+<h4 align="center">🛡️ &nbsp;Security &amp; Systems</h4>
+<p align="center">
+  <img src="https://img.shields.io/badge/Adversarial%20ML-8B0000?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Malware%20Analysis-B22222?style=for-the-badge&logo=virustotal&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/Active%20Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/Networking-005571?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+</p>
 
 <br/>
+
+---
 
 ## 🚀 What I'm Working On
 
@@ -113,36 +114,48 @@ I build software and I study how it breaks. My background is **AI & Data Science
 <tr>
 <td width="50%" valign="top">
 
-### 🧱 Job Application Tracker
-Full-stack app to track applications end to end — company, role, status, timeline, notes.
+### 🧱 &nbsp;Job Application Tracker
 
-`Django MVT` → migrating to `React + DRF + PostgreSQL + AWS`
+Full-stack app to track applications end to end — company, role, status, timeline and notes.
+
+**`Django MVT`** → migrating to **`React`** **`DRF`** **`PostgreSQL`** **`AWS`**
+
+<br/>
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 Code-Mixed LLM Benchmark
+### 🤖 &nbsp;Code-Mixed LLM Benchmark
+
 Measuring how well small open LLMs follow **Romanized Hindi/Marathi–English** instructions. Built and run on an H100 HPC cluster.
 
-`PyTorch` `Transformers` `SLURM`
+**`PyTorch`** **`Transformers`** **`SLURM`**
+
+<br/>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🛡️ Hybrid Android Malware Detection
-Combining static and dynamic features into a single ML detection pipeline.
+### 🛡️ &nbsp;Hybrid Android Malware Detection
 
-`Python` `scikit-learn` `Static + Dynamic Analysis`
+Combining static and dynamic features into a single machine-learning detection pipeline.
+
+**`Python`** **`scikit-learn`** **`Static + Dynamic Analysis`**
+
+<br/>
 
 </td>
 <td width="50%" valign="top">
 
-### 📚 Retrieval-Augmented Generation
-RAG pipeline over custom document sets — chunking, embeddings, retrieval, grounded generation.
+### 📚 &nbsp;Retrieval-Augmented Generation
 
-`Python` `LangChain` `Vector Search`
+RAG pipeline over custom document sets — chunking, embeddings, retrieval and grounded generation.
+
+**`Python`** **`LangChain`** **`Vector Search`**
+
+<br/>
 
 </td>
 </tr>
@@ -150,64 +163,80 @@ RAG pipeline over custom document sets — chunking, embeddings, retrieval, grou
 
 <br/>
 
+---
+
 ## 🔬 Research
 
-| Work | Domain | Status |
-|------|--------|--------|
-| **Code-mixed Hindi/Marathi–English instruction benchmark for small open LLMs** | NLP · LLM Evaluation | In progress |
-| **Hybrid Android Malware Detection** | Security · Machine Learning | In progress |
-| **Adversarial Machine Learning: Security Threats in AI Models** | AI Security | Seminar presented |
+<div align="center">
 
-> Supervised by **Dr. Samayveer Singh**, Associate Professor, NIT Jalandhar.
+| Work | Domain | Status |
+| :--- | :--- | :---: |
+| **Code-mixed Hindi/Marathi–English instruction benchmark for small open LLMs** | NLP · LLM Evaluation | 🟡 In progress |
+| **Hybrid Android Malware Detection** | Security · Machine Learning | 🟡 In progress |
+| **Adversarial Machine Learning: Security Threats in AI Models** | AI Security | ✅ Presented |
+
+</div>
+
+<p align="center"><i>Supervised by <b>Dr. Samayveer Singh</b>, Associate Professor, NIT Jalandhar.</i></p>
 
 <br/>
 
+---
+
 ## 📌 Pinned Projects
 
-<div align="center">
+<p align="center">
   <a href="https://github.com/Pandurang-More/Retrieval-Augmented-Generation">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pandurang-More&repo=Retrieval-Augmented-Generation&theme=tokyonight&hide_border=true" />
   </a>
   <a href="https://github.com/Pandurang-More/Medicare">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pandurang-More&repo=Medicare&theme=tokyonight&hide_border=true" />
   </a>
-</div>
-<div align="center">
+</p>
+<p align="center">
   <a href="https://github.com/Pandurang-More/DSA">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pandurang-More&repo=DSA&theme=tokyonight&hide_border=true" />
   </a>
   <a href="https://github.com/Pandurang-More/ShoppingAIAgent">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pandurang-More&repo=ShoppingAIAgent&theme=tokyonight&hide_border=true" />
   </a>
-</div>
+</p>
 
 <br/>
+
+---
 
 ## 📊 GitHub Stats
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pandurang-More&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&rank_icon=github" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pandurang-More&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" height="165" />
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Pandurang-More&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&rank_icon=github" height="170" />
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pandurang-More&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" height="170" />
+</p>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Pandurang-More&hide_border=true&theme=tokyonight" height="165" />
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Pandurang-More&hide_border=true&theme=tokyonight" height="170" />
+</p>
 
 <br/>
+
+---
 
 ## 🤝 Connect
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/pandurangmore/"><img src="https://img.shields.io/badge/Let's_connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:morepb.is.25@nitj.ac.in"><img src="https://img.shields.io/badge/Drop_me_a_mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/pandurangmore/">
+    <img src="https://img.shields.io/badge/Let's%20connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="mailto:morepb.is.25@nitj.ac.in">
+    <img src="https://img.shields.io/badge/Drop%20me%20a%20mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 <br/>
 
-<div align="center">
-  <i>Build it well. Then try to break it.</i>
-</div>
+<p align="center"><i>Build it well. Then try to break it.</i></p>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" />
